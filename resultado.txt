@@ -1,0 +1,1 @@
+El archivo 'data/datos.txt' tiene 10 líneas.
